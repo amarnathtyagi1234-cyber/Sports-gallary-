@@ -1,0 +1,9 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#d2691e"/>
+  <circle cx="400" cy="300" r="100" fill="#ff8c00" stroke="#000000" stroke-width="3"/>
+  <line x1="400" y1="200" x2="400" y2="400" stroke="#000000" stroke-width="2"/>
+  <line x1="300" y1="300" x2="500" y2="300" stroke="#000000" stroke-width="2"/>
+  <path d="M 320 220 Q 400 240 480 220" stroke="#000000" stroke-width="2" fill="none"/>
+  <path d="M 320 380 Q 400 360 480 380" stroke="#000000" stroke-width="2" fill="none"/>
+  <text x="400" y="480" font-family="Arial" font-size="48" fill="#ffffff" text-anchor="middle" font-weight="bold">BASKETBALL</text>
+</svg>
